@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="SeatSegment.cs" />
+  </Folder>
+  <Project Path="WinFormsApp1.csproj" />
+</Solution>
